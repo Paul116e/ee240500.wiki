@@ -34,4 +34,4 @@
     在本次lab中，將試著recompile kernel與修改rootfs，CMake對於這樣的過程扮演著重要的角色。
 * **Questions about the topic or our lab**
 
-    
+    目前沒有問題。
