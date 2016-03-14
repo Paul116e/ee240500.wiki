@@ -37,6 +37,7 @@
     開發的Web開發框架，主要用於開發資料庫網站應用程式。Rails是一套專業的開發框架，採用了MVC
     (Model-View-Control)模式、內建支援單元測試和整合測試、支援Ajax和RESTful介面、ORM機制，
     以及支援各種最新的業界標準像是HTML5、JQuery等等功能。
+
     * Django：可以說是Python最著名的Web Framework，擁有免費開放原始碼，著重快速開發、高效能，
     並遵從DRY(Don't Repeat Yourself)守則，致力於淺顯易懂和優雅的程式碼，使用類似Model–view–
     controller(MVC) pattern的架構。
