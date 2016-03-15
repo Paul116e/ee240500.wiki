@@ -21,7 +21,7 @@
 
 * **Questions about the topic or our lab**
 
-  
+    目前沒有問題
 
 ### Web framework like ruby on rails, django, etc.
 * **Introduction**  
@@ -53,4 +53,4 @@
 
 * **Questions about the topic or our lab**
 
-  
+    對於web framework之運作方式還有些不懂，希望能有更詳細的說明。  
