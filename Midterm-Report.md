@@ -348,12 +348,12 @@
 		move(tp[10], d2[10], d3[10]);
 	}
  
-	// 畫出Normal版迷宮
+	// 畫出 Normal 版迷宮
         function loadEasy() {
 		drawMaze( ' maze_normal.png ' , 15, 15); 
 	}
 
-        // 畫出Hard版迷宮 
+    // 畫出 Hard 版迷宮 
 	function loadHard() {
 		drawMaze( ' maze_hard.png ' , 15, 10);
 	}
