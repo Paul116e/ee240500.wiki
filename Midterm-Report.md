@@ -12,7 +12,7 @@
       右: 平放於桌面，並向右傾斜accelerometers
     
 * **Codes(Html5/Javascript)**
-
+*
     <!DOCTYPE html>
     <html>
     <head>
