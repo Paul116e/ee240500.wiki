@@ -92,7 +92,7 @@
     }
 	
 	/* Get data from xdata */
-        var batch = 30;
+    var batch = 30;
 	var samples = batch;
 	var timecycle = 0;
 	var requestCounter = 0;
@@ -193,7 +193,7 @@
 		}
 	}
 
-        /* Setup the maze */
+    /* Setup the maze */
 	var canvas;
 	var context;
  
@@ -372,7 +372,7 @@
 </body>
 </html>
 
-* **Problems encountered**
+### Problems encountered
 
     1. 在Windows上繪製的迷宮地圖，以Ubuntu的Firefox開啟時，會出現顏色改變的問題
     2. 一開始讀取accelerometers資料時，由於只單獨讀取xdata.0，因此出現些許錯誤
