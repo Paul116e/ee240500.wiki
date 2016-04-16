@@ -13,9 +13,9 @@
     
 * **Codes(Html5/Javascript)**
 
-<!DOCTYPE html>
-<html>
-<head>
+    <!DOCTYPE html>
+    <html>
+    <head>
 	<meta charset= "UTF-8" />
 	<title>The Maze</title>
 	<style>
