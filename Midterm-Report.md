@@ -1,6 +1,6 @@
 # Midterm Report
 ### Title: Maze Game
-* **How to setup and run**
+### How to setup and run
 
     * 設計一個內建有兩張迷宮地圖(Normal/Hard)的網頁，透過Nitrogen6x讀取accelerometers的
     資料(運用kl25_sensors.c將資料讀取至sensor data files xdata.0 or xdata.1)，操控
@@ -11,8 +11,8 @@
       左: 平放於桌面，並向左傾斜accelerometers
       右: 平放於桌面，並向右傾斜accelerometers
     
-* **Codes(Html5/Javascript)**
-*
+### Codes(Html5/Javascript)
+
     <!DOCTYPE html>
     <html>
     <head>
