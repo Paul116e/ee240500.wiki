@@ -359,8 +359,8 @@
 	}
 
 	</script>
-</head>
-<body>   
+    </head>
+    <body>   
 	<canvas id= "canvas" >
 	</canvas>
 	<div>
@@ -369,8 +369,8 @@
 	<div id="position" style="width:175px;background-color:yellow;opacity: 0.4;margin: 0 auto;text-align: center;font-size: 20px"></div>
 	</div>
 	<img id= "face" src= " face.png " >
-</body>
-</html>
+    </body>
+    </html>
 
 ### Problems encountered
 
