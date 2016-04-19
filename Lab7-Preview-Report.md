@@ -22,7 +22,7 @@
     Free Pascal、Fortran、Java等。
 * **Questions about the topic or our lab**
 
-   
+    目前沒有問題
 
 ### System emulator (e.g., QEMU)
 * **Introduction**  
@@ -42,3 +42,4 @@
     並運用 QEMU 執行 oprofile。
 * **Questions about the topic or our lab**
 
+    對於oprofile還不太理解，希望能詳細說明
