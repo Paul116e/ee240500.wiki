@@ -21,13 +21,13 @@
 * **Related parts of our lab**  
 
     本次lab將在linux上編譯與執行scull driver。所謂的scull driver為一種字元裝置驅動程式(char driver)，
-    scull的作用是「讓使用者可把一塊記憶區當成字元裝置來使用」，scull所驅動的目標裝置是一塊記憶區，因 此不
-    需依賴任何特殊硬體，只要有linux平台就可以編譯與執行，不提供任何實用功能，只展示核心與char driver之間軟
+    scull的作用是「讓使用者可把一塊記憶區當成字元裝置來使用」，scull所驅動的目標裝置是一塊記憶區，因此不需
+    依賴任何特殊硬體，只要有linux平台就可以編譯與執行，不提供任何實用功能，只展示核心與char driver之間軟
     體介面。 
 
 * **Questions about the topic or our lab**
 
-   
+    目前沒有問題   
 
 ### GPIO and I2C
 * **Introduction**  
@@ -49,7 +49,8 @@
 
 * **Related parts of our lab**  
 
-    本次lab將運用Nitrogen6X上的GPIO pins作為Input/Output
+    本次lab將運用Nitrogen6X上的GPIO pins作為Input/Output，熟悉其操作方式。
  
 * **Questions about the topic or our lab**
 
+    對I2C仍有些不解，希望能詳細說明
