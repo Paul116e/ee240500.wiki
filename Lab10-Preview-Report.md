@@ -14,7 +14,7 @@
   
 * **Questions about the topic or our lab**
 
-
+    想請問Standard Servos與一般的Servos有何不同？
   
 
 ### Compass sensors
@@ -27,3 +27,5 @@
     在本次的lab中，將會運用各式式樣的sensors，讓Boe-Bot car在不同的情況下進行控制，對於Final Project同樣是必須充分掌握的部份。
 
 * **Questions about the topic or our lab**
+
+    目前沒有問題
